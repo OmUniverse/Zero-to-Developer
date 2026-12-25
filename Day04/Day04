@@ -1,0 +1,24 @@
+# Operators in Python :- 
+
+# 1- Arithmetic Operators :- (+, -, *, /, %, //, **)
+
+
+a = 4
+b = 6
+
+
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a%b) # Modulus ( To calculate the remander)
+
+print(33/4)
+
+print(a//b) # Floor_division / Truncation (Divide and remove decimal part from answer)
+
+print(5//2)
+
+print(5**3) # Exponential (to calculate the power of a number 5**3 => 5*5*5= 125)
+
+print(2**5)
